@@ -1,0 +1,11 @@
+---
+description: "AIBS project-wide engineering, Skills, security, and Git acceptance rules."
+alwaysApply: true
+---
+The canonical project instructions are in the repository-root AGENTS.md.
+1. Read and follow AGENTS.md before making changes.
+2. Read relevant docs/ files.
+3. Discover relevant installed Agent Skills per docs/SKILLS_POLICY.md and read SKILL.md before use.
+4. Follow docs/GIT_WORKFLOW.md: dev, local acceptance, explicit user approval, then main.
+5. Do not directly develop on main, merge without explicit approval, deploy production, force-push, or perform destructive operations without authorization.
+6. Keep this adapter thin; maintain canonical rules in AGENTS.md and docs/.

@@ -1,0 +1,37 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+private/
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+# Build/dependencies
+node_modules/
+vendor/
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+.output/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+# Local AI/editor state
+CLAUDE.local.md
+.claude/settings.local.json
+.cursor/local/
+# Test artifacts
+playwright-report/
+test-results/
